@@ -2,10 +2,10 @@
 
 | Assistant  | Role  |  
 |---|---|
-| XXXXX  | Developer  |   
-| XXXXX |  Front-End Expert |  
-| XXXXX |  Scrum Master |  
-
+| Alexandru Martinas  | Coordinator  |   
+| Sergio Salcedo |  Developer |  
+| Jordi Gòdia |  Scrum Master |  
+| Manel Dueñas |  Developer |  
 
 ## Spring Planing Overview
 
