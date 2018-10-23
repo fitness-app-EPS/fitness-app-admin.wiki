@@ -18,4 +18,4 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 |---|---|
 | Manuel Dueñas  | Use Cases  |   
 | Sergio Salcedo |  Navigation (GUI) |  
-| Jordi Gòdia |  Product Backlog | 
+| Jordi Gòdia & Alexandru Martinas |  Product Backlog | 
