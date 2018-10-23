@@ -16,7 +16,6 @@ Considering the proposed distribution in the model Kanban, the overall activitie
 
 | Team Member  | Overall Task Desription  |  
 |---|---|
-
 | Manuel Dueñas  | Use Cases  |   
 | Sergio Salcedo |  Navigation (GUI) |  
 | Jordi Gòdia |  Product Backlog | 
