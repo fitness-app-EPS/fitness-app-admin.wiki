@@ -2,9 +2,9 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Alexandru Martinas  | Coordinator  |   
+| Alexandru Martinas  | Scrum Master  |   
 | Sergio Salcedo |  Developer |  
-| Jordi Gòdia |  Scrum Master |  
+| Jordi Gòdia |  Developer |  
 | Manel Dueñas |  Developer |  
 
 ## Spring Planing Overview
