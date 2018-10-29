@@ -17,6 +17,7 @@
 | T | Finish the mockup | Jordi Gòdia & Sergio Salcedo | 5-11-2018 |
 | T | Create scripts for the BD and setup it  | Manel Dueñas & Alexandru Martinas| 5-11-2018 |
 | D | Talked about general aspects about the app | All | 5-11-2018 |
+| T | Creation of the App's Logo | Alexandru Martinas | 5-11-2018 |
 
 T: Task
 D: Decision
