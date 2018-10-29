@@ -13,4 +13,6 @@
 ## Sprint Restrospective
 
 ## Prototypes
-[Links:](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Prototypes)
+[User Protype](https://invis.io/46OU5MVM3W9)
+
+[Trainer Prototype](https://invis.io/YDOU1V04KE6)
