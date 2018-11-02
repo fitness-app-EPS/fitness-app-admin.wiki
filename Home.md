@@ -15,6 +15,5 @@
 ## Sprint Restrospective
 
 ## Prototypes
-[UserRolGUI Protoype](https://invis.io/YDOU1V04KE6)
+[UserRol + TrainerRol Prototypes](https://invis.io/YDOU1V04KE6)
 
-[TrainerRoleGUI Prototype](https://invis.io/YDOU1V04KE6)
