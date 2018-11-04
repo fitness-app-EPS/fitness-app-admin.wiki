@@ -2,9 +2,9 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Alexandru Martinas  | Scrum Master  |   
+| Alexandru Martinas  | Developer  |   
 | Sergio Salcedo |  Developer |  
-| Jordi Gòdia |  Developer |  
+| Jordi Gòdia |  Scrum Master |  
 | Manel Dueñas |  Developer |  
 
 ## Problems/Difficulties
