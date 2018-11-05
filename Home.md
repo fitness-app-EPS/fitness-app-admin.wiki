@@ -3,7 +3,7 @@
 ## Sprint Planning
 [Sprint Planning ](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-Planning-(23-10-2018))
 
-# Sprint 1: Building screens distribution
+### Sprint 1: Building screens distribution
 
 ![](https://imgur.com/yng87Vq)
 
