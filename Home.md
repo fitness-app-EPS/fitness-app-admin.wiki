@@ -5,8 +5,8 @@
 
 ### Sprint 1: Building screens distribution
 
-![](https://imgur.com/yng87Vq)
-
+![](https://i.imgur.com/yng87Vq.png)
+![](https://i.imgur.com/vI9c20h.png)
 ## Daily Meeting
 [24-10-2018 ](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Daily-Meeting-24-10-2018)
 
