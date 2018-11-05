@@ -14,6 +14,8 @@
 
 [30-10-2018 ](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Daily-Meeting-30-10-2018)
 
+[05-11-2018 ](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Daily-Meeting-05-11-2018)
+
 ## Sprint Reviews
 
 ## Sprint Restrospective
