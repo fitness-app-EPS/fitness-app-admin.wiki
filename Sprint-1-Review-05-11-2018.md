@@ -15,7 +15,8 @@
 
 ![](https://i.imgur.com/WN7qFAu.png)
 
-[DESCRIPTION GOES HERE]
+
+I think that being the first Sprint where we started working as a team we have met our goals. We have been recommended to prioritize the organization of the project as well as in the development of the Android client and we have succeeded in finalizing it, although we have been left out of Sprint's previous planning, under no circumstances do we get rid of the work of the next Sprint since it will focus on the web service and database processing that are things that we needed to do what we have been waiting for (update user profile data and register / login) aside from the Android prototype that we have managed to complete.
 
 
 ## Brun-up (Velocity) Graph
