@@ -24,7 +24,7 @@ I think that being the first Sprint where we started working as a team we have m
 
 [IMAGE GOES HERE]
 
-[DESCRIPTION GOES HERE]
+It is the first Sprint, starting from 0 we have gone from less to more as well as improving teamwork and despite having encountered small obstacles we have overcome them and we have finished. From now on the results will be faster.
 
 ## Client Improvements 
 
