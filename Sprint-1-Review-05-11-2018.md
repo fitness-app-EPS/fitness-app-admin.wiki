@@ -22,7 +22,7 @@ I think that being the first Sprint where we started working as a team we have m
 ## Brun-up (Velocity) Graph
 *Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![](https://drive.google.com/file/d/1bWgAkUzKUZDmzGqhNsB8zMVomF5_B235/view?usp=sharing)
 
 It is the first Sprint, starting from 0 we have gone from less to more as well as improving teamwork and despite having encountered small obstacles we have overcome them and we have finished. From now on the results will be faster.
 
