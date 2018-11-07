@@ -11,8 +11,6 @@
 
 ## Burn-down Graph
 
-*Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
-
 ![](https://i.imgur.com/WN7qFAu.png)
 
 
@@ -20,7 +18,6 @@ I think that being the first Sprint where we started working as a team we have m
 
 
 ## Brun-up (Velocity) Graph
-*Here we need an image reflecting the advances in the Burn-up graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
 ![](https://i.imgur.com/fSJ2yXG.png)
 
