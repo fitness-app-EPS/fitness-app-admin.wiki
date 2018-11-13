@@ -21,6 +21,8 @@ Fit4You
 
 [12-11-2018 ](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Daily-Meeting-12-11-2018)
 
+[13-11-2018 ](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Daily-Meeting-13-11-2018)
+
 ## Sprint Reviews
 [Sprint 1 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-1-Review-05-11-2018)
 
