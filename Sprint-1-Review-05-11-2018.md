@@ -4,7 +4,7 @@
 
 | Action  | Brief Description  | Completed  
 |---|---|---|
-| Layouts creation  | We had to create a lot of layouts that the app will have to use.  |   Yes |
+| Layouts creation  | We had to create a lot of layouts the app will have to use.  |   Yes |
 | Code the functionality of the layouts |  In order to implement the transition between the layouts we had to implement some functionalities in Android Studio |  Yes |
 | Bug Fixing | Some bugs appeared when implementing the layouts, so we had to fix them |  Yes |
 | BD creation | We also created the BD and all the tables the app will need | Yes |
