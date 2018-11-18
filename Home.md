@@ -28,6 +28,8 @@ Fit4You
 ## Sprint Reviews
 [Sprint 1 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-1-Review-05-11-2018)
 
+[Sprint 2 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-2-Review-20-11-2018)
+
 ## Sprint Restrospective
 [Sprint 1 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-1-Retrospective-05-11-2018)
 
