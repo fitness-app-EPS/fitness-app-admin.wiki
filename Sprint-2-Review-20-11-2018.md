@@ -20,7 +20,7 @@ However, we were surprised when we knew that the only important thing we had to 
 
 ![](https://i.imgur.com/DSGYelQ.png)
 
-
+Since the issues weren't closed till the late day the graph is strange but this doesn't mean that they weren't done.
 
 ## Client Improvements 
 
@@ -28,4 +28,4 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-|  |  |  
+| Scrum organization | The issues managment was not as good as it should have been |  
