@@ -9,16 +9,16 @@
 
 ## Burn-down Graph
 
-![]()
+![](https://i.imgur.com/BbRpJiL.png)
 
 
 This second sprint we had lots of issues with the server and the datasource. Some people of our team weren't able to setup it, so we had to distribute the work, in order to make everyone have something to do. As we said on the last review, we had to modify our sprint planning since a different one was required. 
 However, we were surprised when we knew that the only important thing we had to present this sprint was the "Web Page", since in our project it's only for the administrator (to make him able to insert/delete/modify the data from the DB.
 
 
-## Brun-up (Velocity) Graph
+## Burn-up (Velocity) Graph
 
-![]()
+![](https://i.imgur.com/DSGYelQ.png)
 
 
 
