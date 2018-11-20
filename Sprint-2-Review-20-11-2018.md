@@ -28,4 +28,4 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-| Scrum organization | The issues managment was not as good as it should have been |  
+| Scrum organization | The issues management was not as good as it should have been |  
