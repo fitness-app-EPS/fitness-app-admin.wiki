@@ -18,9 +18,9 @@ However, we were surprised when we knew that the only important thing we had to 
 
 ## Burn-up (Velocity) Graph
 
-![](https://i.imgur.com/DSGYelQ.png)
+![](https://i.imgur.com/eGogYnY.png)
 
-Since the issues weren't closed till the late day the graph is strange but this doesn't mean that they weren't done.
+Since the issues weren't closed till the late day the graph is strange but this doesn't mean that they weren't done. We'll improve this aspect on the next sprint.
 
 ## Client Improvements 
 
