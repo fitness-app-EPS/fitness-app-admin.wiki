@@ -37,6 +37,8 @@ Fit4You
 ## Sprint Restrospective
 [Sprint 1 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-1-Retrospective-05-11-2018)
 
+[Sprint 2 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-2-Retrospective-20-11-2018)
+
 ## Prototypes
 [UserRol + TrainerRol Prototypes](https://invis.io/YDOU1V04KE6)
 
