@@ -19,7 +19,7 @@
 
 | Action  | Description |  
 |---|---|
-| Increase the working hours | In order to solve the issues we've found we decided that the best option would be increasing the working hours  |   
+| Increase the working hours | In order to solve the issues we've found, we decided that the best option would be increasing the working hours  |   
 | Better sprint planning | In order to solve the problems we've had with Scrum we've decided that the best option was to do a better management of KANBAN |
 
 ## Next Sprint Team Organization
