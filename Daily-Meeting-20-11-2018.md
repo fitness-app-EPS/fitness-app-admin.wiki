@@ -19,4 +19,4 @@
 | D | Sprint 3 planification | All | 10-12-2018 |
 | T | User can update his data | Sergio Salcedo | 10-12-2018 |
 | T | Specific Daily Tip | Manel Dueñas | 10-12-2018 |
-| T | Github pull request handlement | Manel Dueñas | 10-12-2018 |
+| T | Github pull request handling | Manel Dueñas | 10-12-2018 |
