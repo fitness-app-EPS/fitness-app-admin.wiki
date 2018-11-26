@@ -14,4 +14,4 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-|  |  | All |  |
+| T | We've been working to connect the DB to the admin interface | Alexandru Martinas & Jordi Gòdia | 3-12-18 |
