@@ -16,5 +16,5 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | We've been working to connect the DB to the admin interface | Alexandru Martinas & Jordi Gòdia | 03-12-2018 |
-| T | Worked on fragments | Sergio Salcedo | 03-12-2018 |
+| T | We've been working to connect the DB to the admin interface | Alexandru Martinas & Jordi Gòdia | 10-12-2018 |
+| T | Worked on fragments | Sergio Salcedo | 10-12-2018 |
