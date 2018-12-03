@@ -13,5 +13,5 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| T | Worked on API integration | All | 03-12-2018 |
-| D | Talked about some BD organization | All | 03-12-2018 |
+| T | Worked on API integration | All | 10-12-2018 |
+| D | Talked about some BD organization | All | 10-12-2018 |
