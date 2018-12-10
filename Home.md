@@ -44,10 +44,14 @@ Fit4You
 
 [Sprint 2 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-2-Review-20-11-2018)
 
+[Sprint 3 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-3-Review-10-12-2018)
+
 ## Sprint Restrospective
 [Sprint 1 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-1-Retrospective-05-11-2018)
 
 [Sprint 2 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-2-Retrospective-20-11-2018)
+
+[Sprint 3 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-3-Retrospective-10-12-2018)
 
 ## Prototypes
 [UserRol + TrainerRol Prototypes](https://invis.io/YDOU1V04KE6)
