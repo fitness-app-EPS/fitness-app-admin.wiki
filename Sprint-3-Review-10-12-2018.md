@@ -8,23 +8,23 @@
 | Client register integration | The registration of the users and trainers has also been integrated | Yes |
 | Questionnaire creation | We've created the questionnaire the user will have to answer in order to know what body type does he have | Yes |
 
+
+
 ## Burn-down Graph
 
 ![](https://i.imgur.com/llJ3tFi.png)
 
-This is the Admin graph
+This is the Admin graph. We couldn't start before since we had to ask some important things to the member that left our group. After that, we started doing all the issues we had to do for this sprint.
 
 
 ![](https://i.imgur.com/VpusVmS.png)
 
-This is the Api graph
+This is the Api graph. Only one issue was left to be done, so the graph isn't as complete as the other ones. Almost all the work we had to do at this part was related with the admin, so it can be found at the admin's graph.
 
 
 ![](https://i.imgur.com/C4t6pKN.png)
 
-This is the client graph
-
-
+This is the client graph. We started with some issues already done, since some admin tasks were done at the client kanban. Even though we've started late, the evolution of the work we've done is good, mainly because the story points are near to the yellow line.  
 
 
 
@@ -40,4 +40,3 @@ For the conclusions we need to reflect improvement points reflected by our custo
 
 | Client Improvement  | Description |  
 |---|---|
-|  |  |
