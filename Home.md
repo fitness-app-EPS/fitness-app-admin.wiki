@@ -50,6 +50,8 @@ Fit4You
 
 [Sprint 3 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-3-Review-10-12-2018)
 
+[Sprint 4 Review](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-4-Review-09-01-2019)
+
 ## Sprint Restrospective
 [Sprint 1 Retrospective](https://github.com/fitness-app-EPS/fitness-app-admin/wiki/Sprint-1-Retrospective-05-11-2018)
 
