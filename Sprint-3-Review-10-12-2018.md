@@ -32,7 +32,7 @@ This is the client graph. We started with some issues already done, since some a
 
 ![](https://i.imgur.com/ugzgpDt.png)
 
-On this sprint we've improved our scrum usage. However, the difference between the yellow line and the story points should be lower. Another thing we could improve is the starting date, since we took started too late because we lost a core member. 
+On this sprint we've improved our scrum usage. However, the difference between the yellow line and the story points should be lower. Another thing we could improve is the starting date, since we started too late because we lost a core member. 
 
 ## Client Improvements 
 
